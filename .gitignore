@@ -24,3 +24,5 @@ data/
 *.mp4
 !examples/**/*.mp4
 *.log
+
+evaluation/final runs/
