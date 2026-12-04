@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environments and secrets: never commit these
+venv/
+.venv/
+env/
+.env
+.streamlit/secrets.toml
+
+# Editors
+.vscode/
+
+# Heavy files: weights, data, videos, generated runs
+weights/*
+!weights/README.md
+!weights/botsort.yaml
+data/
+*.pt
+*.pth
+*.zip
+*.mp4
+!examples/**/*.mp4
+*.log

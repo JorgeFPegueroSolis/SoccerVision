@@ -1,0 +1,9 @@
+clip,video,team,passes_completed,passes_lost,possession_s,possession_pct,clip_s,labeled_possession_s
+arsenal_mancity,arsel man city.mp4,Arsenal,1,1,6,9.9,61.7,60.7
+arsenal_mancity,arsel man city.mp4,Man City,11,1,54.7,90.1,61.7,60.7
+barca_madrid,barca madrid.mp4,Barca,5,1,24,44.4,56.8,54
+barca_madrid,barca madrid.mp4,Madrid,10,1,30,55.6,56.8,54
+depor_valladolid,depor valladolid.mp4,Depor,5,2,20,39.2,74.9,51
+depor_valladolid,depor valladolid.mp4,Valladolid,6,1,31,60.8,74.9,51
+madrid_girona,madrid girona.mp4,Madrid,27,1,74.4,68.6,116.4,108.4
+madrid_girona,madrid girona.mp4,Girona,11,0,34,31.4,116.4,108.4

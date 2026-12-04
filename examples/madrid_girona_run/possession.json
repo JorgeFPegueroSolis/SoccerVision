@@ -1,0 +1,16 @@
+{
+  "possession_pct": {
+    "0": 78.6,
+    "1": 21.4
+  },
+  "frames_with_known_possession_pct": 79.4,
+  "passes_completed": {
+    "0": 17,
+    "1": 2
+  },
+  "possessions_lost": {
+    "0": 0,
+    "1": 2
+  },
+  "spells": 40
+}
