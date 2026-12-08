@@ -6,13 +6,10 @@
 Capstone project for ITAI 2277 at HCC.</p>
 
 <p align="center">
-  <a href="https://huggingface.co/spaces/JFpeguero/soccervision">Live demo (Hugging Face Space)</a> ·
   <a href="docs/SoccerVision_Presentation_JorgePeguero_ITAI2277.pdf">Final presentation</a> ·
   <a href="https://www.linkedin.com/in/jorge-felix-peguero-solis">LinkedIn</a>
 </p>
 
-> **Demo video:** *add the link here once it is recorded.*
-> The Space is protected and runs on a paid GPU, so it is paused when not in use. If you want to try it, contact me on LinkedIn.
 
 ![SoccerVision app](examples/app_screenshot.png)
 
